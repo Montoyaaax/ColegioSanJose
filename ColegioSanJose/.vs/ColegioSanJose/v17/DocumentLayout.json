@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7972AC4C-F382-41F6-8702-270404D6783B}|ColegioSanJose.csproj|c:\\users\\david\\onedrive\\escritorio\\das901\\desafio2_mc230529_das\\colegiosanjose\\views\\materia\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7972AC4C-F382-41F6-8702-270404D6783B}|ColegioSanJose.csproj|solutionrelative:views\\materia\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7972AC4C-F382-41F6-8702-270404D6783B}|ColegioSanJose.csproj|c:\\users\\david\\onedrive\\escritorio\\das901\\desafio2_mc230529_das\\colegiosanjose\\views\\materia\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7972AC4C-F382-41F6-8702-270404D6783B}|ColegioSanJose.csproj|solutionrelative:views\\materia\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7972AC4C-F382-41F6-8702-270404D6783B}|ColegioSanJose.csproj|c:\\users\\david\\onedrive\\escritorio\\das901\\desafio2_mc230529_das\\colegiosanjose\\views\\expedientes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7972AC4C-F382-41F6-8702-270404D6783B}|ColegioSanJose.csproj|solutionrelative:views\\expedientes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7972AC4C-F382-41F6-8702-270404D6783B}|ColegioSanJose.csproj|c:\\users\\david\\onedrive\\escritorio\\das901\\desafio2_mc230529_das\\colegiosanjose\\views\\alumnos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7972AC4C-F382-41F6-8702-270404D6783B}|ColegioSanJose.csproj|solutionrelative:views\\alumnos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7972AC4C-F382-41F6-8702-270404D6783B}|ColegioSanJose.csproj|c:\\users\\david\\onedrive\\escritorio\\das901\\desafio2_mc230529_das\\colegiosanjose\\views\\alumnos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7972AC4C-F382-41F6-8702-270404D6783B}|ColegioSanJose.csproj|solutionrelative:views\\alumnos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7972AC4C-F382-41F6-8702-270404D6783B}|ColegioSanJose.csproj|c:\\users\\david\\onedrive\\escritorio\\das901\\desafio2_mc230529_das\\colegiosanjose\\views\\alumnos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7972AC4C-F382-41F6-8702-270404D6783B}|ColegioSanJose.csproj|solutionrelative:views\\alumnos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7972AC4C-F382-41F6-8702-270404D6783B}|ColegioSanJose.csproj|c:\\users\\david\\onedrive\\escritorio\\das901\\desafio2_mc230529_das\\colegiosanjose\\views\\expedientes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7972AC4C-F382-41F6-8702-270404D6783B}|ColegioSanJose.csproj|solutionrelative:views\\expedientes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7972AC4C-F382-41F6-8702-270404D6783B}|ColegioSanJose.csproj|c:\\users\\david\\onedrive\\escritorio\\das901\\desafio2_mc230529_das\\colegiosanjose\\views\\expedientes\\graficapromedios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7972AC4C-F382-41F6-8702-270404D6783B}|ColegioSanJose.csproj|solutionrelative:views\\expedientes\\graficapromedios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\Views\\Materia\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Materia\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\Views\\Materia\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Materia\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T23:06:52.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\Views\\Materia\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Materia\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\Views\\Materia\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Materia\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T23:06:36.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\Views\\Alumnos\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Alumnos\\Details.cshtml",
+              "ToolTip": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\Views\\Alumnos\\Details.cshtml",
+              "RelativeToolTip": "Views\\Alumnos\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T23:06:06.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\Views\\Alumnos\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Alumnos\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\Views\\Alumnos\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Alumnos\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T23:06:03.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\Views\\Alumnos\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Alumnos\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\Views\\Alumnos\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Alumnos\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T23:05:41.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\Views\\Expedientes\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Expedientes\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\Views\\Expedientes\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Expedientes\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T23:05:19.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\Views\\Expedientes\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Expedientes\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\Views\\Expedientes\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Expedientes\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T23:01:51.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GraficaPromedios.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\Views\\Expedientes\\GraficaPromedios.cshtml",
+              "RelativeDocumentMoniker": "Views\\Expedientes\\GraficaPromedios.cshtml",
+              "ToolTip": "C:\\Users\\david\\OneDrive\\Escritorio\\DAS901\\Desafio2_MC230529_DAS\\ColegioSanJose\\Views\\Expedientes\\GraficaPromedios.cshtml",
+              "RelativeToolTip": "Views\\Expedientes\\GraficaPromedios.cshtml",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAswF0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T22:47:57.698Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

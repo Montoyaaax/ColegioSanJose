@@ -1,0 +1,189 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<style>
+    .hero-section {
+        background: linear-gradient(135deg, #eef4ff, #dbeafe);
+        border-radius: 25px;
+        padding: 50px;
+        margin-top: 30px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .hero-title {
+        font-size: 60px;
+        font-weight: bold;
+        color: #0f172a;
+    }
+
+    .hero-subtitle {
+        font-size: 30px;
+        color: #334155;
+        margin-top: 10px;
+    }
+
+    .hero-description {
+        font-size: 20px;
+        color: #475569;
+        margin-top: 15px;
+    }
+
+    .dashboard-cards {
+        margin-top: 40px;
+    }
+
+    .dashboard-card {
+        border-radius: 25px;
+        padding: 30px;
+        text-align: center;
+        background-color: white;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+        transition: 0.3s;
+        height: 100%;
+    }
+
+    .dashboard-card:hover {
+        transform: translateY(-8px);
+    }
+
+    .dashboard-icon {
+        font-size: 60px;
+        margin-bottom: 20px;
+    }
+
+    .btn-dashboard {
+        margin-top: 20px;
+        border-radius: 15px;
+        padding: 10px 20px;
+        font-weight: bold;
+    }
+</style>
+
+<div class="hero-section">
+    <div class="row align-items-center">
+
+        <div class="col-md-3 text-center">
+            <div style="font-size:120px;">🏫</div>
+        </div>
+
+        <div class="col-md-9">
+            <div class="hero-title">
+                Bienvenido
+            </div>
+
+            <div class="hero-subtitle">
+                Sistema de Gestión Académica
+            </div>
+
+            <div class="hero-description">
+                Administra alumnos, materias, expedientes y consulta estadísticas de rendimiento académico.
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class="row dashboard-cards">
+
+    <div class="col-md-4 col-lg-2 mb-4">
+        <div class="dashboard-card">
+
+            <div class="dashboard-icon">👨‍🎓</div>
+
+            <h4>Alumnos</h4>
+
+            <p>
+                Gestiona la información de los alumnos.
+            </p>
+
+            <a asp-controller="Alumnos"
+               asp-action="Index"
+               class="btn btn-primary btn-dashboard">
+                Ver alumnos
+            </a>
+
+        </div>
+    </div>
+
+    <div class="col-md-4 col-lg-2 mb-4">
+        <div class="dashboard-card">
+
+            <div class="dashboard-icon">📚</div>
+
+            <h4>Materias</h4>
+
+            <p>
+                Administra las materias del colegio.
+            </p>
+
+            <a asp-controller="Materia"
+               asp-action="Index"
+               class="btn btn-success btn-dashboard">
+                Ver materias
+            </a>
+
+        </div>
+    </div>
+
+    <div class="col-md-4 col-lg-2 mb-4">
+        <div class="dashboard-card">
+
+            <div class="dashboard-icon">📁</div>
+
+            <h4>Expedientes</h4>
+
+            <p>
+                Consulta y administra expedientes académicos.
+            </p>
+
+            <a asp-controller="Expedientes"
+               asp-action="Index"
+               class="btn btn-secondary btn-dashboard">
+                Ver expedientes
+            </a>
+
+        </div>
+    </div>
+
+    <div class="col-md-4 col-lg-2 mb-4">
+        <div class="dashboard-card">
+
+            <div class="dashboard-icon">📊</div>
+
+            <h4>Promedios</h4>
+
+            <p>
+                Consulta el promedio de notas por alumno.
+            </p>
+
+            <a asp-controller="Expedientes"
+               asp-action="Promedios"
+               class="btn btn-warning btn-dashboard">
+                Ver promedios
+            </a>
+
+        </div>
+    </div>
+
+    <div class="col-md-4 col-lg-2 mb-4">
+        <div class="dashboard-card">
+
+            <div class="dashboard-icon">📈</div>
+
+            <h4>Gráfica</h4>
+
+            <p>
+                Visualiza estadísticas de rendimiento.
+            </p>
+
+            <a asp-controller="Expedientes"
+               asp-action="GraficaPromedios"
+               class="btn btn-info btn-dashboard">
+                Ver gráfica
+            </a>
+
+        </div>
+    </div>
+
+</div>

@@ -1,0 +1,182 @@
+﻿@model IEnumerable<ColegioSanJose.Models.ViewModels.PromedioAlumno>
+
+@{
+    ViewData["Title"] = "Promedios";
+}
+
+<style>
+
+    .page-banner {
+        background: linear-gradient(135deg, #dcfce7, #dbeafe);
+        border-radius: 25px;
+        padding: 40px;
+        margin-top: 25px;
+        margin-bottom: 30px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+
+    .banner-title {
+        font-size: 50px;
+        font-weight: bold;
+        color: #0f172a;
+    }
+
+    .banner-subtitle {
+        font-size: 22px;
+        color: #475569;
+    }
+
+    .main-card {
+        background-color: white;
+        border-radius: 25px;
+        padding: 30px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+
+    .custom-table {
+        margin-top: 20px;
+    }
+
+        .custom-table thead {
+            background-color: #eff6ff;
+        }
+
+        .custom-table th {
+            padding: 18px;
+            border: none;
+            font-size: 18px;
+        }
+
+        .custom-table td {
+            padding: 20px;
+            vertical-align: middle;
+        }
+
+    .student-circle {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: #16a34a;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+    }
+
+    .promedio-badge {
+        padding: 10px 18px;
+        border-radius: 12px;
+        font-weight: bold;
+        color: white;
+        font-size: 16px;
+    }
+
+    .promedio-alto {
+        background-color: #16a34a;
+    }
+
+    .promedio-medio {
+        background-color: #f59e0b;
+    }
+
+    .promedio-bajo {
+        background-color: #dc2626;
+    }
+</style>
+
+<div class="page-banner">
+
+    <div class="row align-items-center">
+
+        <div class="col-md-2 text-center">
+            <div style="font-size:90px;">📊</div>
+        </div>
+
+        <div class="col-md-10">
+
+            <div class="banner-title">
+                Promedios Académicos
+            </div>
+
+            <div class="banner-subtitle">
+                Consulta el rendimiento promedio de cada alumno.
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="main-card">
+
+    <table class="table custom-table">
+
+        <thead>
+
+            <tr>
+
+                <th></th>
+
+                <th>
+                    Alumno
+                </th>
+
+                <th>
+                    Promedio General
+                </th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in Model)
+            {
+                <tr>
+
+                    <td>
+
+                        <div class="student-circle">
+                            @item.NombreCompleto.Substring(0, 1)
+                        </div>
+
+                    </td>
+
+                    <td>
+                        @item.NombreCompleto
+                    </td>
+
+                    <td>
+
+                        @if (item.Promedio >= 8)
+                        {
+                            <span class="promedio-badge promedio-alto">
+                                @item.Promedio.ToString("0.00")
+                            </span>
+                        }
+                        else if (item.Promedio >= 6)
+                        {
+                            <span class="promedio-badge promedio-medio">
+                                @item.Promedio.ToString("0.00")
+                            </span>
+                        }
+                        else
+                        {
+                            <span class="promedio-badge promedio-bajo">
+                                @item.Promedio.ToString("0.00")
+                            </span>
+                        }
+
+                    </td>
+
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+</div>

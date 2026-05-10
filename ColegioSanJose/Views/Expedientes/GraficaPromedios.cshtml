@@ -1,0 +1,134 @@
+﻿@model IEnumerable<ColegioSanJose.Models.ViewModels.PromedioAlumno>
+
+@{
+    ViewData["Title"] = "Gráfica de Promedios";
+}
+
+<style>
+
+    .page-banner {
+        background: linear-gradient(135deg, #fef3c7, #dbeafe);
+        border-radius: 25px;
+        padding: 40px;
+        margin-top: 25px;
+        margin-bottom: 30px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+
+    .banner-title {
+        font-size: 50px;
+        font-weight: bold;
+        color: #0f172a;
+    }
+
+    .banner-subtitle {
+        font-size: 22px;
+        color: #475569;
+    }
+
+    .chart-card {
+        background-color: white;
+        border-radius: 25px;
+        padding: 40px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+</style>
+
+<div class="page-banner">
+
+    <div class="row align-items-center">
+
+        <div class="col-md-2 text-center">
+            <div style="font-size:90px;">📈</div>
+        </div>
+
+        <div class="col-md-10">
+
+            <div class="banner-title">
+                Gráfica de Promedios
+            </div>
+
+            <div class="banner-subtitle">
+                Visualiza el rendimiento académico de los alumnos mediante estadísticas gráficas.
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="chart-card">
+
+    <canvas id="graficaPromedios"></canvas>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+
+    const labels = [
+        @foreach (var item in Model)
+        {
+                @Html.Raw($"'{item.NombreCompleto}',")
+        }
+    ];
+
+    const data = [
+        @foreach (var item in Model)
+        {
+                @item.Promedio.ToString(System.Globalization.CultureInfo.InvariantCulture)
+                @Html.Raw(",")
+        }
+    ];
+
+    const ctx = document.getElementById('graficaPromedios');
+
+    new Chart(ctx, {
+        type: 'bar',
+
+        data: {
+            labels: labels,
+
+            datasets: [{
+                label: 'Promedio General',
+                data: data,
+                backgroundColor: [
+                    '#3b82f6',
+                    '#10b981',
+                    '#f59e0b',
+                    '#8b5cf6',
+                    '#ef4444',
+                    '#06b6d4'
+                ],
+                borderRadius: 12
+            }]
+        },
+
+        options: {
+
+            responsive: true,
+
+            plugins: {
+
+                legend: {
+                    display: true
+                }
+
+            },
+
+            scales: {
+
+                y: {
+                    beginAtZero: true,
+                    max: 10
+                }
+
+            }
+
+        }
+
+    });
+
+</script>

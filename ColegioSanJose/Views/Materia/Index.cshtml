@@ -1,0 +1,184 @@
+﻿@model IEnumerable<ColegioSanJose.Models.DB.Materium>
+
+@{
+    ViewData["Title"] = "Materias";
+}
+
+<style>
+
+    .page-banner {
+        background: linear-gradient(135deg, #ecfeff, #dbeafe);
+        border-radius: 25px;
+        padding: 40px;
+        margin-top: 25px;
+        margin-bottom: 30px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+
+    .banner-title {
+        font-size: 50px;
+        font-weight: bold;
+        color: #0f172a;
+    }
+
+    .banner-subtitle {
+        font-size: 22px;
+        color: #475569;
+    }
+
+    .main-card {
+        background-color: white;
+        border-radius: 25px;
+        padding: 30px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+
+    .custom-table {
+        margin-top: 20px;
+    }
+
+        .custom-table thead {
+            background-color: #eff6ff;
+        }
+
+        .custom-table th {
+            padding: 18px;
+            border: none;
+            font-size: 18px;
+        }
+
+        .custom-table td {
+            padding: 20px;
+            vertical-align: middle;
+        }
+
+    .subject-circle {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: #0ea5e9;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+    }
+
+    .btn-custom {
+        border-radius: 12px;
+        padding: 8px 16px;
+        font-weight: 600;
+    }
+
+    .btn-create {
+        border-radius: 15px;
+        padding: 12px 20px;
+        font-weight: bold;
+    }
+</style>
+
+<div class="page-banner">
+
+    <div class="row align-items-center">
+
+        <div class="col-md-2 text-center">
+            <div style="font-size:90px;">📚</div>
+        </div>
+
+        <div class="col-md-7">
+            <div class="banner-title">
+                Materias
+            </div>
+
+            <div class="banner-subtitle">
+                Administra las materias impartidas por el colegio.
+            </div>
+        </div>
+
+        <div class="col-md-3 text-end">
+
+            <a asp-action="Create"
+               class="btn btn-primary btn-create">
+                ➕ Nueva Materia
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="main-card">
+
+    <table class="table custom-table">
+
+        <thead>
+            <tr>
+
+                <th></th>
+
+                <th>
+                    Nombre de Materia
+                </th>
+
+                <th>
+                    Docente
+                </th>
+
+                <th>
+                    Acciones
+                </th>
+
+            </tr>
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in Model)
+            {
+                <tr>
+
+                    <td>
+                        <div class="subject-circle">
+                            @item.NombreMateria.Substring(0, 1)
+                        </div>
+                    </td>
+
+                    <td>
+                        @item.NombreMateria
+                    </td>
+
+                    <td>
+                        @item.Docente
+                    </td>
+
+                    <td>
+
+                        <a asp-action="Edit"
+                           asp-route-id="@item.MateriaId"
+                           class="btn btn-primary btn-custom">
+                            Editar
+                        </a>
+
+                        <a asp-action="Details"
+                           asp-route-id="@item.MateriaId"
+                           class="btn btn-info btn-custom">
+                            Detalles
+                        </a>
+
+                        <a asp-action="Delete"
+                           asp-route-id="@item.MateriaId"
+                           class="btn btn-danger btn-custom">
+                            Eliminar
+                        </a>
+
+                    </td>
+
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+</div>

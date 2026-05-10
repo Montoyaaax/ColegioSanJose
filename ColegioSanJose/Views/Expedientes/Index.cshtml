@@ -1,0 +1,238 @@
+﻿@model IEnumerable<ColegioSanJose.Models.DB.Expediente>
+
+@{
+    ViewData["Title"] = "Expedientes";
+}
+
+<style>
+
+    .page-banner {
+        background: linear-gradient(135deg, #ede9fe, #dbeafe);
+        border-radius: 25px;
+        padding: 40px;
+        margin-top: 25px;
+        margin-bottom: 30px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+
+    .banner-title {
+        font-size: 50px;
+        font-weight: bold;
+        color: #0f172a;
+    }
+
+    .banner-subtitle {
+        font-size: 22px;
+        color: #475569;
+    }
+
+    .main-card {
+        background-color: white;
+        border-radius: 25px;
+        padding: 30px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+
+    .custom-table {
+        margin-top: 20px;
+    }
+
+        .custom-table thead {
+            background-color: #eff6ff;
+        }
+
+        .custom-table th {
+            padding: 18px;
+            border: none;
+            font-size: 18px;
+        }
+
+        .custom-table td {
+            padding: 20px;
+            vertical-align: middle;
+        }
+
+    .expediente-circle {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: #7c3aed;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+    }
+
+    .btn-custom {
+        border-radius: 12px;
+        padding: 8px 16px;
+        font-weight: 600;
+    }
+
+    .btn-create {
+        border-radius: 15px;
+        padding: 12px 20px;
+        font-weight: bold;
+    }
+
+    .nota-badge {
+        padding: 10px 15px;
+        border-radius: 12px;
+        font-weight: bold;
+        color: white;
+    }
+
+    .nota-alta {
+        background-color: #16a34a;
+    }
+
+    .nota-media {
+        background-color: #f59e0b;
+    }
+
+    .nota-baja {
+        background-color: #dc2626;
+    }
+</style>
+
+<div class="page-banner">
+
+    <div class="row align-items-center">
+
+        <div class="col-md-2 text-center">
+            <div style="font-size:90px;">📁</div>
+        </div>
+
+        <div class="col-md-7">
+            <div class="banner-title">
+                Expedientes
+            </div>
+
+            <div class="banner-subtitle">
+                Gestiona las notas y materias inscritas por cada alumno.
+            </div>
+        </div>
+
+        <div class="col-md-3 text-end">
+
+            <a asp-action="Create"
+               class="btn btn-primary btn-create">
+                ➕ Nuevo Expediente
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="main-card">
+
+    <table class="table custom-table">
+
+        <thead>
+            <tr>
+
+                <th></th>
+
+                <th>
+                    Alumno
+                </th>
+
+                <th>
+                    Materia
+                </th>
+
+                <th>
+                    Nota Final
+                </th>
+
+                <th>
+                    Observaciones
+                </th>
+
+                <th>
+                    Acciones
+                </th>
+
+            </tr>
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in Model)
+            {
+                <tr>
+
+                    <td>
+                        <div class="expediente-circle">
+                            @item.Alumno.Nombre.Substring(0, 1)@item.Alumno.Apellido.Substring(0, 1)
+                        </div>
+                    </td>
+
+                    <td>
+                        @(item.Alumno.Nombre + " " + item.Alumno.Apellido)
+                    </td>
+
+                    <td>
+                        @item.Materia.NombreMateria
+                    </td>
+
+                    <td>
+
+                        @if (item.NotaFinal >= 8)
+                        {
+                            <span class="nota-badge nota-alta">
+                                @item.NotaFinal
+                            </span>
+                        }
+                        else if (item.NotaFinal >= 6)
+                        {
+                            <span class="nota-badge nota-media">
+                                @item.NotaFinal
+                            </span>
+                        }
+                        else
+                        {
+                            <span class="nota-badge nota-baja">
+                                @item.NotaFinal
+                            </span>
+                        }
+
+                    </td>
+
+                    <td>
+                        @item.Observaciones
+                    </td>
+
+                    <td>
+
+                        <a asp-action="Edit"
+                           asp-route-id="@item.ExpedienteId"
+                           class="btn btn-primary btn-custom">
+                            Editar
+                        </a>
+
+                        <a asp-action="Details"
+                           asp-route-id="@item.ExpedienteId"
+                           class="btn btn-info btn-custom">
+                            Detalles
+                        </a>
+
+                        <a asp-action="Delete"
+                           asp-route-id="@item.ExpedienteId"
+                           class="btn btn-danger btn-custom">
+                            Eliminar
+                        </a>
+
+                    </td>
+
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+</div>
